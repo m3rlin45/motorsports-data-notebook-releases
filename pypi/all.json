@@ -1,24 +1,24 @@
 {
   "motorsports-data-notebook": {
     "releases": {
-      "1.4.0": [
+      "1.4.1": [
         {
           "comment_text": "",
           "digests": {
-            "md5": "946998eeb59c76315a426757b80c52b8",
-            "sha256": "9492211a2a7e948560bb0a3065be8f07633e4bf7163af9047cf8681b95ef6e0b"
+            "md5": "d04524254cfabbc2e4223f2537daaa58",
+            "sha256": "923f94b6227a9be6cd559ceeb7eff05bd5206b7fac17ebc62e1e5b1310ad6ca6"
           },
           "downloads": -1,
-          "filename": "motorsports_data_notebook-1.4.0-py3-none-any.whl",
+          "filename": "motorsports_data_notebook-1.4.1-py3-none-any.whl",
           "has_sig": false,
-          "md5_digest": "946998eeb59c76315a426757b80c52b8",
+          "md5_digest": "d04524254cfabbc2e4223f2537daaa58",
           "packagetype": "bdist_wheel",
           "python_version": "py3",
           "requires_python": "<4.0,>=3.12",
-          "size": 679051,
-          "upload_time": "2026-11-27T02:47:48.953945Z",
-          "upload_time_iso_8601": "2026-11-27T02:47:48.953945Z",
-          "url": "./motorsports_data_notebook-1.4.0-py3-none-any.whl",
+          "size": 679052,
+          "upload_time": "2026-12-08T03:06:03.035945Z",
+          "upload_time_iso_8601": "2026-12-08T03:06:03.035945Z",
+          "url": "./motorsports_data_notebook-1.4.1-py3-none-any.whl",
           "yanked": false,
           "yanked_reason": null
         }
